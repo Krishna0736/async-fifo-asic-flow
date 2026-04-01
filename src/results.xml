@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1774879055" />
+    <testcase name="fifo_test" classname="test_fifo" file="/home/krishn_a7/OpenLane/designs/async_fifo/src/test_fifo.py" lineno="6" time="0.006766080856323242" sim_time_ns="451.0" ratio_time="66656.01691391521" />
+  </testsuite>
+</testsuites>
