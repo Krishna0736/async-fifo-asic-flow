@@ -39,7 +39,7 @@ The design follows the robust Clifford E. Cummings architecture to ensure zero d
 ### 1. Functional Verification (GTKWave)
 Using a self-checking Python testbench, the design was validated for burst-mode operations. The waveform confirms stable flag transitions and data integrity across clocks.
 
-![GTKWave Simulation Results](./docs/gtk_waves.png)
+![GTKWave Simulation Results](gtk_waves.png)
 
 ### 2. Physical Design (Silicon Layout)
 The design was pushed through the OpenLane flow, resulting in a ready-to-fab GDSII layout.
@@ -47,7 +47,7 @@ The design was pushed through the OpenLane flow, resulting in a ready-to-fab GDS
 * **Total Cell Count:** 592 Standard Cells
 * **Utilization:** 45%
 
-![GDSII Final Layout](./docs/chip_design.png)
+![GDSII Final Layout](chip_design.png)
 
 ---
 
