@@ -55,6 +55,7 @@ The design was pushed through the OpenLane flow, resulting in a ready-to-fab GDS
 ```bash
 ├── src/            # Verilog source code modules
 ├── sim/            # Cocotb testbenches and Makefiles
-├── docs/           # Waveform and GDS layout screenshots
+├── gtk_waves.png   # Screenshot of gtk_waves
+├── chip_design.png # Screenshot of Asynchronous FIFO_chip
 ├── config.json     # OpenLane configuration
 └── README.md       # Project documentation
